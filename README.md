@@ -1,12 +1,43 @@
-# React + Vite
+# 🔐 Login & Signup Page
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple and responsive Login & Signup Page built with React.
+This project demonstrates form handling, state management, and basic UI design in React.
+It can be used as a starter template for authentication flows in larger applications.
 
-Currently, two official plugins are available:
+# 🛠️ Tech Stack
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+React – Component-based UI
+Vite – Fast development build tool 
+CSS - styling 
 
-## Expanding the ESLint configuration
+# ✨ Features
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+👤 User-friendly Login form
+
+📝 Signup form with input validation
+
+🎨 Responsive UI (works on desktop & mobile)
+
+⚡ Fast and lightweight
+
+# ⚙️ Installation
+
+Clone the repo and run the project locally:
+
+# Clone this repository
+git clone https://github.com/Zaqwan-Waseem/Login-SignUp-Page-
+
+# Move into project folder
+cd login-signup-page  
+
+# Install dependencies
+npm install  
+
+
+# 🚀 Future Improvements
+
+Add backend authentication (Node.js + MongoDB)
+
+Form validation with libraries like react-hook-form or Formik
+
+Remember Me / Forgot Password functionality
